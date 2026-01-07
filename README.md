@@ -1,5 +1,8 @@
 ## cockpit-machines-nix
 
+> **Warning**: This project is a work in progress. Features, configuration, or usage details may change significantly and are not yet stabilized.
+
+
 Nix flake that packages [`cockpit-machines`](https://github.com/cockpit-project/cockpit-machines) so it can be used with NixOS `services.cockpit.plugins`.
 
 ### Use from a host flake
